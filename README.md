@@ -20,6 +20,7 @@ All in [`sql/car_rental.sql`](sql/car_rental.sql) (SQL Server / T-SQL):
 ## Files
 | Path | Content |
 |---|---|
+| `docs/project_report.docx` | Final project report (Hebrew) |
 | `sql/car_rental.sql` | Schema, data and analytics |
 | `powerbi/car_rental.pbix` | Power BI report |
 | `data/car_rental_data.xlsx` | Source data |
